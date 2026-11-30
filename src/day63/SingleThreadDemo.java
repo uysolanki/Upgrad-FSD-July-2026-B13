@@ -4,6 +4,7 @@ public class SingleThreadDemo {
 
 	public static void main(String[] args) {
 		
+		System.out.println(Thread.currentThread().getName());
 		for(int i=1001;i<=2000;i++)
 		{
 			System.out.println("\t\t" +i);
