@@ -21,9 +21,7 @@ public class MultithreadSleepDemo {
 		
 		System.out.println("Thread 1 new Priority " + thread1.getPriority());
 		System.out.println("Thread 2 new Priority " + thread2.getPriority());
-
 	}
-
 }
 
 //Priority_Min     1
