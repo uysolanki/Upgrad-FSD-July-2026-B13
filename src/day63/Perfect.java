@@ -10,6 +10,7 @@ public class Perfect implements Runnable{
 	
 	@Override
 	public void run() {
+		System.out.println("Perfect thread name "+ Thread.currentThread().getName());
 		int sum=0;
 		for(int i=1;i<number;i++)
 		{

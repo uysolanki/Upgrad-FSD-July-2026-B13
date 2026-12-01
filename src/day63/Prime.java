@@ -9,6 +9,7 @@ public class Prime implements Runnable {
 	}
 	@Override
 	public void run() {
+		System.out.println("Prime thread name "+ Thread.currentThread().getName());
 		int flag=0;
 		for(int i=2;i<number;i++)
 		{
