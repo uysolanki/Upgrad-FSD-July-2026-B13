@@ -10,7 +10,7 @@ public class MySQLDBConnectionUpgradB13 {
 	{
 		Class.forName("com.mysql.jdbc.Driver");    //8.0.33 "com.mysql.cj.jdbc.Driver"
 		Connection connection = DriverManager.getConnection(
-		    "jdbc:mysql://localhost:3306/upgradb13db", "root", ""
+		    "jdbc:mysql://192.168.1.117:3306/upgradb13db", "root", ""
 		);
 		return connection;
 	}
