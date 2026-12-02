@@ -31,8 +31,7 @@ public class ThreadUsingLambda4 {
 				{
 					flag=1;
 					break;
-				}
-					
+				}	
 			}
 			
 			if(flag==0)
