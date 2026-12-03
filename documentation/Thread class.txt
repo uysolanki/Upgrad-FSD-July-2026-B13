@@ -1,0 +1,36 @@
+package java.lang;
+
+public class Thread implements Runnable
+{
+
+//constructors
+public Thread() {...}
+public Thread(String name) {...}
+public Thread(Runnable target) {...}
+public Thread(Runnable target, String name) {...}
+public Thread(ThreadGroup group){...}
+..many more
+
+public static void sleep(long millis) throws InterruptedException
+public static void sleep(long millis,int nanos) throws InterruptedException
+
+
+public synchronized void start()   //most important method in the Thread class
+{
+	tasks :
+	1.Creates a native OS thread   //windows windows system call / mac / linux System calls 
+	1.Allocates memory for the new thread (a new stack in memory)
+	2.Registers the new thread with the JVM
+	3.Handsover the thread to scheduler
+	4.Marks the thread as “alive”     //garbage collector will revoke memory from dead threads
+	5.Calls run() method internally to initiate thread execution
+	6.Updates Thread state NEW  →  RUNNABLE  → (RUNNING)
+}
+// all these 6 tasks are performed by which method?
+// it is performed by the predefind start() of the java.lang.Thread class
+public static void stop(){...}
+public final void setPriority(int newPriority){...}
+public final int getPriority(){...}
+...
+...
+}
