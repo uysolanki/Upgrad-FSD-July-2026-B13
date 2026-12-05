@@ -17,6 +17,6 @@ public class Father extends Thread
 		} catch (InterruptedException e) {
 			e.printStackTrace();
 		}
-		bank.deposit(15000);
+		bank.deposit(7000);
 	}
 }

@@ -34,6 +34,7 @@ public class Bank {
 	public synchronized void deposit(double depositAmount)
 	{
 		 balance+=depositAmount;
+		 if(getBalance()>10000)
 		 notify();
 	}
 
